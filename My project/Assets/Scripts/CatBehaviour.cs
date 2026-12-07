@@ -38,7 +38,7 @@ public class CatBehaviour : MonoBehaviour
             return;
         }
 
-        SetInteractionPrompt("Press E to give the item to the cat.");
+        SetInteractionPrompt("Press E to drop or approach and press E give the item to the cat.");
 
         if (Keyboard.current == null || !Keyboard.current.eKey.wasPressedThisFrame)
             return;
